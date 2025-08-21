@@ -6,7 +6,7 @@ Course: Android App Development Term Project
 
 App: SafeBurst
 
- 
+
 Project Description
 
 SafeBurst is a personal safety Android application that allows users to discreetly trigger protective actions such as a fake phone call, GPS location sharing, or notification muting by using a secret escape phrase or subtle phone gesture.

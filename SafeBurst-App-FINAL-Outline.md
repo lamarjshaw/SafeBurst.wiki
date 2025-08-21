@@ -1,7 +1,11 @@
-SafeBurst Project Outline	
+SafeBurst Project Outline
+	
 Author: Lamar Shaw
+
 Course: Android App Development Term Project
+
 App: SafeBurst
+
  
 Project Description
 
